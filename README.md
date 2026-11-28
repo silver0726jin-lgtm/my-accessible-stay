@@ -1,2 +1,17 @@
-# my-accessible-stay
-Accessible landing pages for Alpine, Jeju, and Barcelona stays
+# Stay & Slow — 접근성 고려 숙소 랜딩 페이지
+
+스페인 바르셀로나, 스위스 알프스, 제주 해안가를 테마로 한 정적 숙소 소개 페이지 모음입니다.
+
+## 페이지
+- `index.html` — 세 숙소를 둘러보는 홈
+- `spain.html` — 바르셀로나 시티뷰
+- `switzerland.html` — 알프스 산 전망 샬레
+- `jeju.html` — 제주 해안가 힐링 숙소
+
+## 이미지
+제주 페이지와 홈 카드에는 저장소의 `jeju.png`를 사용합니다. 스페인과 스위스 페이지는 현재 외부 Unsplash 이미지 URL을 사용하므로, 직접 제공한 원본 이미지로 교체하려면 각각 `spain.html`의 이미지 URL과 `switzerland.html`의 이미지 URL을 로컬 경로로 바꾸면 됩니다.
+
+## 접근성
+페이지 언어 지정, 본문 바로가기, 의미 있는 제목 구조, 이미지 대체 텍스트, 키보드 포커스 표시, 반응형 레이아웃, reduced-motion 설정을 포함합니다. 숙소 정보는 소개용이며 실제 예약 기능은 포함하지 않습니다.
+
+GitHub Pages를 켜면 저장소 루트의 `index.html`이 홈으로 열립니다.
